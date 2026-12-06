@@ -1,0 +1,207 @@
+[zh-cn]
+name = "WBO 协作白板"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO（WhiteBophir）是免费开源的在线协作白板。多人可以同时在同一块白板上绘图，支持可分享的白板链接、无限画布、图片导入、PNG 导出和可选的 JWT 认证。它以单个非 root 容器运行，不需要数据库或账户系统。"
+release_note = "首个 TOS 版本：基于 Docker Hub 官方镜像 lovasoa/wbo:v2.18.48，单容器非 root（UID/GID 1000）运行，容器端口改为 8080，白板数据存放在 /opt/app/server-data。AGPL-3.0 源码：https://github.com/lovasoa/whitebophir。"
+important = "需要 DockerEngine（应用中心会自动安装）。DockerAppData/wbo/server-data 目录需对 UID/GID 1000 可写。WBO 默认没有登录，任何能访问 18102 端口的人都可以在白板上绘图。请只在可信网络使用，或在前端配置带认证的反向代理。可通过 AUTH_SECRET_KEY 启用可选的 JWT 认证。界面为纯 HTTP，暴露公网前请使用 TLS。上游采用 AGPL-3.0，源码与许可证链接见本仓库。aarch64 包仅完成构建与静态校验，未做 ARM 实机测试。"
+
+[zh-hk]
+name = "WBO 協作白板"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO（WhiteBophir）是免費開源的線上協作白板。多人可以同時在同一塊白板上繪圖，支援可分享的白板連結、無限畫布、圖片匯入、PNG 匯出和可選的 JWT 認證。它以單個非 root 容器運行，不需要資料庫或帳戶系統。"
+release_note = "首個 TOS 版本：基於 Docker Hub 官方映像 lovasoa/wbo:v2.18.48，單容器非 root（UID/GID 1000）運行，容器埠改為 8080，白板資料存放在 /opt/app/server-data。AGPL-3.0 原始碼：https://github.com/lovasoa/whitebophir。"
+important = "需要 DockerEngine（應用中心會自動安裝）。DockerAppData/wbo/server-data 目錄需對 UID/GID 1000 可寫。WBO 預設沒有登入，任何能存取 18102 埠的人都可以在白板上繪圖。請只在可信網路使用，或在前端設定帶認證的反向代理。可透過 AUTH_SECRET_KEY 啟用可選的 JWT 認證。介面為純 HTTP，暴露公網前請使用 TLS。上游採用 AGPL-3.0，原始碼與授權連結見本倉庫。aarch64 包僅完成建置與靜態校驗，未做 ARM 實機測試。"
+
+[en-us]
+name = "WBO Whiteboard"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) is a free and open-source online collaborative whiteboard. Several people can draw on the same board at the same time, with shareable board links, unlimited canvases, image import, PNG export and optional JWT authentication. It runs as a single non-root container with no database or account system."
+release_note = "First TOS release: official Docker Hub image lovasoa/wbo:v2.18.48, single non-root container (UID/GID 1000), container port overridden to 8080, board data stored in /opt/app/server-data. AGPL-3.0 source: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine required. DockerAppData/wbo/server-data must be writable by UID/GID 1000. WBO has no built-in login by default, so anyone who can reach port 18102 can draw on boards. Use it only on a trusted network or put an authenticating reverse proxy in front. Optional JWT authentication is available through AUTH_SECRET_KEY. The Web UI is plain HTTP, so use TLS before exposing it online. Upstream is AGPL-3.0, source and license links are in this repository. The aarch64 package is build and static validation only, no ARM hardware test was performed."
+
+[ko-kr]
+name = "WBO 화이트보드"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO(WhiteBophir)는 무료 오픈 소스 온라인 협업 화이트보드입니다. 여러 사용자가 같은 보드에 동시에 그림을 그릴 수 있으며, 공유 가능한 보드 링크, 무제한 캔버스, 이미지 가져오기, PNG 내보내기, 선택적 JWT 인증을 제공합니다. 데이터베이스나 계정 시스템 없이 비루트 단일 컨테이너로 실행됩니다."
+release_note = "첫 TOS 릴리스: 공식 Docker Hub 이미지 lovasoa/wbo:v2.18.48, 비루트 단일 컨테이너(UID/GID 1000), 컨테이너 포트를 8080으로 변경, 보드 데이터는 /opt/app/server-data에 저장. AGPL-3.0 소스: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine이 필요하며 App Center가 자동 설치합니다. DockerAppData/wbo/server-data 디렉터리는 UID/GID 1000이 쓸 수 있어야 합니다. WBO는 기본적으로 로그인이 없으므로 18102 포트에 접근할 수 있는 누구나 보드에 그림을 그릴 수 있습니다. 신뢰할 수 있는 네트워크에서만 사용하거나 인증을 제공하는 역방향 프록시를 앞에 두세요. AUTH_SECRET_KEY로 선택적 JWT 인증을 사용할 수 있습니다. 웹 UI는 일반 HTTP이므로 외부에 노출하기 전에 TLS를 사용하세요. 업스트림은 AGPL-3.0이며 소스와 라이선스 링크는 이 저장소에 있습니다. aarch64 패키지는 빌드와 정적 검증만 수행했으며 ARM 실기 테스트는 하지 않았습니다."
+
+[ja-jp]
+name = "WBO ホワイトボード"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO（WhiteBophir）は無料のオープンソース共同ホワイトボードです。複数人が同じボードに同時に描画でき、共有可能なボード URL、無制限のキャンバス、画像の取り込み、PNG 書き出し、任意の JWT 認証を備えています。データベースやアカウントなしで、非 root の単一コンテナとして動作します。"
+release_note = "最初の TOS リリース：公式 Docker Hub イメージ lovasoa/wbo:v2.18.48、非 root 単一コンテナ（UID/GID 1000）、コンテナポートを 8080 に変更、ボードデータは /opt/app/server-data に保存。AGPL-3.0 ソース：https://github.com/lovasoa/whitebophir。"
+important = "DockerEngine が必要で、App Center が自動インストールします。DockerAppData/wbo/server-data は UID/GID 1000 が書き込める必要があります。WBO は既定でログインがないため、18102 ポートに到達できる誰でもボードに描画できます。信頼できるネットワークでのみ使用するか、認証付きリバースプロキシを前に置いてください。AUTH_SECRET_KEY で任意の JWT 認証を有効にできます。Web UI は平文 HTTP のため、外部公開前に TLS を使用してください。上流は AGPL-3.0 で、ソースとライセンスへのリンクは本リポジトリにあります。aarch64 パッケージはビルドと静的検証のみで、ARM 実機テストは未実施です。"
+
+[de-de]
+name = "WBO Whiteboard"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) ist ein kostenloses Open-Source-Whiteboard für die Zusammenarbeit. Mehrere Personen können gleichzeitig auf derselben Tafel zeichnen. Es bietet teilbare Board-Links, unbegrenzte Leinwände, Bildimport, PNG-Export und optionale JWT-Authentifizierung. Es läuft als einzelner Container ohne Root-Rechte, ohne Datenbank oder Kontosystem."
+release_note = "Erste TOS-Version: offizielles Docker-Hub-Image lovasoa/wbo:v2.18.48, einzelner Container ohne Root-Rechte (UID/GID 1000), Container-Port auf 8080 geändert, Board-Daten unter /opt/app/server-data. AGPL-3.0-Quellcode: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine erforderlich, wird vom App Center automatisch installiert. DockerAppData/wbo/server-data muss für UID/GID 1000 beschreibbar sein. WBO hat standardmäßig keine Anmeldung. Jeder, der Port 18102 erreicht, kann auf Tafeln zeichnen. Nur in einem vertrauenswürdigen Netz verwenden oder einen authentifizierenden Reverse-Proxy davor setzen. Optional ist JWT-Authentifizierung über AUTH_SECRET_KEY verfügbar. Die Web-Oberfläche verwendet reines HTTP. Vor der Veröffentlichung im Internet TLS verwenden. Upstream ist AGPL-3.0, Quellcode- und Lizenzlinks befinden sich in diesem Repository. Das aarch64-Paket wurde nur gebaut und statisch geprüft, kein ARM-Test auf echter Hardware."
+
+[fr-fr]
+name = "WBO Tableau blanc"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) est un tableau blanc collaboratif en ligne libre et open source. Plusieurs personnes peuvent dessiner simultanément sur le même tableau, avec des liens de tableau partageables, des canevas illimités, l'import d'images, l'export PNG et une authentification JWT optionnelle. Il fonctionne dans un seul conteneur non root, sans base de données ni système de comptes."
+release_note = "Première version TOS : image officielle Docker Hub lovasoa/wbo:v2.18.48, conteneur unique non root (UID/GID 1000), port du conteneur modifié en 8080, données des tableaux dans /opt/app/server-data. Source AGPL-3.0 : https://github.com/lovasoa/whitebophir."
+important = "DockerEngine requis, installé automatiquement par l'App Center. DockerAppData/wbo/server-data doit être accessible en écriture par UID/GID 1000. WBO n'a pas de connexion par défaut : toute personne pouvant atteindre le port 18102 peut dessiner sur les tableaux. Utilisez-le uniquement sur un réseau de confiance ou placez un reverse proxy authentifiant devant. Une authentification JWT optionnelle est disponible via AUTH_SECRET_KEY. L'interface utilise HTTP simple. Utilisez TLS avant de l'exposer sur Internet. L'amont est sous AGPL-3.0, les liens vers le code et la licence figurent dans ce dépôt. Le paquet aarch64 a seulement été compilé et validé statiquement, sans test sur matériel ARM."
+
+[it-it]
+name = "WBO Lavagna"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) è una lavagna collaborativa online gratuita e open source. Più persone possono disegnare contemporaneamente sulla stessa lavagna, con link condivisibili, tele illimitate, importazione immagini, esportazione PNG e autenticazione JWT opzionale. Funziona in un unico container non root, senza database né sistema di account."
+release_note = "Prima versione TOS: immagine ufficiale Docker Hub lovasoa/wbo:v2.18.48, container singolo non root (UID/GID 1000), porta del container impostata a 8080, dati delle lavagne in /opt/app/server-data. Sorgente AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine richiesto, installato automaticamente dall'App Center. DockerAppData/wbo/server-data deve essere scrivibile da UID/GID 1000. WBO non ha login predefinito: chiunque raggiunga la porta 18102 può disegnare sulle lavagne. Usalo solo su una rete affidabile o metti davanti un reverse proxy con autenticazione. È disponibile l'autenticazione JWT opzionale tramite AUTH_SECRET_KEY. L'interfaccia usa HTTP semplice. Usa TLS prima di esporla su Internet. L'upstream è AGPL-3.0, i link a sorgente e licenza sono in questo repository. Il pacchetto aarch64 è stato solo compilato e validato staticamente, senza test su hardware ARM."
+
+[es-es]
+name = "WBO Pizarra"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) es una pizarra colaborativa en línea gratuita y de código abierto. Varias personas pueden dibujar a la vez en la misma pizarra, con enlaces compartibles, lienzos ilimitados, importación de imágenes, exportación PNG y autenticación JWT opcional. Se ejecuta en un único contenedor sin root, sin base de datos ni sistema de cuentas."
+release_note = "Primera versión para TOS: imagen oficial de Docker Hub lovasoa/wbo:v2.18.48, contenedor único sin root (UID/GID 1000), puerto del contenedor cambiado a 8080, datos de las pizarras en /opt/app/server-data. Código fuente AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "Requiere DockerEngine, que App Center instala automáticamente. DockerAppData/wbo/server-data debe ser escribible por UID/GID 1000. WBO no tiene inicio de sesión por defecto: cualquiera que alcance el puerto 18102 puede dibujar en las pizarras. Úsalo solo en una red de confianza o coloca delante un proxy inverso con autenticación. La autenticación JWT opcional está disponible mediante AUTH_SECRET_KEY. La interfaz usa HTTP simple. Usa TLS antes de exponerla a Internet. El proyecto original es AGPL-3.0 y los enlaces al código y la licencia están en este repositorio. El paquete aarch64 solo se compiló y validó estáticamente, sin pruebas en hardware ARM."
+
+[hu-hu]
+name = "WBO Tábla"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "A WBO (WhiteBophir) ingyenes, nyílt forráskódú online együttműködő tábla. Többen rajzolhatnak egyszerre ugyanarra a táblára, megosztható táblahivatkozásokkal, korlátlan vásznakkal, képimporttal, PNG-exporttal és opcionális JWT-hitelesítéssel. Egyetlen nem root konténerben fut, adatbázis és fiókrendszer nélkül."
+release_note = "Első TOS kiadás: hivatalos Docker Hub kép lovasoa/wbo:v2.18.48, egyetlen nem root konténer (UID/GID 1000), a konténer portja 8080-ra állítva, a táblák adatai a /opt/app/server-data alatt. AGPL-3.0 forrás: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine szükséges, az App Center automatikusan telepíti. A DockerAppData/wbo/server-data könyvtárnak írhatónak kell lennie UID/GID 1000 számára. A WBO alapértelmezés szerint nem kér bejelentkezést: aki eléri az 18102 portot, rajzolhat a táblákra. Csak megbízható hálózaton használja, vagy tegyen elé hitelesítő reverse proxyt. Opcionális JWT-hitelesítés érhető el az AUTH_SECRET_KEY segítségével. A felület sima HTTP-t használ. Internetes közzététel előtt használjon TLS-t. A felsőbb projekt AGPL-3.0 licencű, a forrás- és licenchivatkozások ebben a tárolóban találhatók. Az aarch64 csomag csak buildelési és statikus ellenőrzésen esett át, ARM hardveres teszt nem történt."
+
+[pl-pl]
+name = "WBO Tablica"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) to darmowa i otwartoźródłowa internetowa tablica współpracy. Kilka osób może rysować jednocześnie na tej samej tablicy, z linkami do udostępniania, nieograniczonymi płótnami, importem obrazów, eksportem PNG i opcjonalnym uwierzytelnianiem JWT. Działa w jednym kontenerze bez uprawnień roota, bez bazy danych i systemu kont."
+release_note = "Pierwsze wydanie TOS: oficjalny obraz Docker Hub lovasoa/wbo:v2.18.48, pojedynczy kontener bez roota (UID/GID 1000), port kontenera zmieniony na 8080, dane tablic w /opt/app/server-data. Źródło AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "Wymagany DockerEngine, instalowany automatycznie przez App Center. DockerAppData/wbo/server-data musi być zapisywalne dla UID/GID 1000. WBO domyślnie nie ma logowania: każdy, kto dotrze do portu 18102, może rysować na tablicach. Używaj tylko w zaufanej sieci lub umieść z przodu uwierzytelniające odwrotne proxy. Opcjonalne uwierzytelnianie JWT jest dostępne przez AUTH_SECRET_KEY. Interfejs działa przez zwykłe HTTP. Przed wystawieniem do Internetu użyj TLS. Projekt nadrzędny ma licencję AGPL-3.0, a linki do źródeł i licencji znajdują się w tym repozytorium. Pakiet aarch64 został tylko zbudowany i sprawdzony statycznie, bez testów na sprzęcie ARM."
+
+[tr-tr]
+name = "WBO Beyaz Tahta"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) ücretsiz ve açık kaynaklı bir çevrimiçi işbirlikçi beyaz tahtadır. Birden fazla kişi aynı tahtaya aynı anda çizebilir, paylaşılabilir tahta bağlantıları, sınırsız tuval, görsel içe aktarma, PNG dışa aktarma ve isteğe bağlı JWT kimlik doğrulaması sunar. Veritabanı veya hesap sistemi olmadan kök olmayan tek bir kapsayıcıda çalışır."
+release_note = "İlk TOS sürümü: resmi Docker Hub imajı lovasoa/wbo:v2.18.48, kök olmayan tek kapsayıcı (UID/GID 1000), kapsayıcı portu 8080 olarak değiştirildi, tahta verileri /opt/app/server-data altında. AGPL-3.0 kaynak: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine gerekir ve App Center tarafından otomatik kurulur. DockerAppData/wbo/server-data dizini UID/GID 1000 tarafından yazılabilir olmalıdır. WBO varsayılan olarak oturum açma gerektirmez: 18102 portuna ulaşan herkes tahtalara çizebilir. Yalnızca güvenilir bir ağda kullanın veya önüne kimlik doğrulamalı bir ters proxy koyun. AUTH_SECRET_KEY ile isteğe bağlı JWT kimlik doğrulaması kullanılabilir. Web arayüzü düz HTTP kullanır. İnternete açmadan önce TLS kullanın. Üst proje AGPL-3.0 lisanslıdır, kaynak ve lisans bağlantıları bu depoda bulunur. aarch64 paketi yalnızca derlendi ve statik olarak doğrulandı, ARM donanım testi yapılmadı."
+
+[ru-ru]
+name = "WBO Доска"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) — бесплатная доска для совместной работы с открытым исходным кодом. Несколько человек могут рисовать на одной доске одновременно. Поддерживаются общие ссылки на доски, неограниченное число холстов, импорт изображений, экспорт в PNG и необязательная аутентификация JWT. Работает в одном контейнере без прав root, без базы данных и системы аккаунтов."
+release_note = "Первый выпуск для TOS: официальный образ Docker Hub lovasoa/wbo:v2.18.48, один контейнер без прав root (UID/GID 1000), порт контейнера изменён на 8080, данные досок хранятся в /opt/app/server-data. Исходный код AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "Требуется DockerEngine, App Center устанавливает его автоматически. DockerAppData/wbo/server-data должен быть доступен для записи UID/GID 1000. По умолчанию в WBO нет входа: любой, кто может подключиться к порту 18102, может рисовать на досках. Используйте только в доверенной сети или поставьте перед ним обратный прокси с аутентификацией. Необязательная аутентификация JWT доступна через AUTH_SECRET_KEY. Веб-интерфейс работает по обычному HTTP. Перед публикацией в интернете используйте TLS. Исходный проект распространяется под AGPL-3.0, ссылки на исходный код и лицензию приведены в этом репозитории. Пакет aarch64 только собран и проверен статически, тестирование на оборудовании ARM не проводилось."
+
+[pt-pt]
+name = "WBO Quadro"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) é um quadro branco colaborativo online gratuito e de código aberto. Várias pessoas podem desenhar ao mesmo tempo no mesmo quadro, com ligações partilháveis, telas ilimitadas, importação de imagens, exportação PNG e autenticação JWT opcional. Funciona num único contentor sem root, sem base de dados nem sistema de contas."
+release_note = "Primeira versão TOS: imagem oficial do Docker Hub lovasoa/wbo:v2.18.48, contentor único sem root (UID/GID 1000), porta do contentor alterada para 8080, dados dos quadros em /opt/app/server-data. Código-fonte AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "Requer DockerEngine, instalado automaticamente pelo App Center. DockerAppData/wbo/server-data tem de ser gravável por UID/GID 1000. O WBO não tem início de sessão por predefinição: qualquer pessoa que alcance a porta 18102 pode desenhar nos quadros. Use apenas numa rede de confiança ou coloque à frente um proxy inverso com autenticação. A autenticação JWT opcional está disponível através de AUTH_SECRET_KEY. A interface usa HTTP simples. Use TLS antes de a expor à Internet. O projeto original é AGPL-3.0 e as ligações ao código e à licença estão neste repositório. O pacote aarch64 foi apenas compilado e validado estaticamente, sem testes em hardware ARM."
+
+[cs-cz]
+name = "WBO Tabule"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) je bezplatná open-source online tabule pro spolupráci. Několik lidí může kreslit na stejnou tabuli současně, se sdílenými odkazy, neomezenými plátny, importem obrázků, exportem PNG a volitelným ověřováním JWT. Běží v jediném kontejneru bez rootu, bez databáze a bez systému účtů."
+release_note = "První vydání pro TOS: oficiální obraz Docker Hub lovasoa/wbo:v2.18.48, jeden kontejner bez rootu (UID/GID 1000), port kontejneru změněn na 8080, data tabulí v /opt/app/server-data. Zdrojový kód AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "Vyžaduje DockerEngine, který App Center nainstaluje automaticky. DockerAppData/wbo/server-data musí být zapisovatelné pro UID/GID 1000. WBO ve výchozím stavu nemá přihlášení: kdokoli, kdo dosáhne na port 18102, může kreslit na tabule. Používejte pouze v důvěryhodné síti nebo před něj umístěte ověřující reverzní proxy. Volitelné ověřování JWT je dostupné přes AUTH_SECRET_KEY. Rozhraní používá prosté HTTP. Před zveřejněním na internetu použijte TLS. Upstream je pod AGPL-3.0, odkazy na zdrojový kód a licenci jsou v tomto repozitáři. Balíček aarch64 byl pouze sestaven a staticky ověřen, test na hardwaru ARM neproběhl."
+
+[da-dk]
+name = "WBO Whiteboard"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) er en gratis open source online samarbejdstavle. Flere personer kan tegne på samme tavle samtidigt, med delelige links, ubegrænsede lærreder, billedimport, PNG-eksport og valgfri JWT-godkendelse. Den kører i én container uden root, uden database eller kontosystem."
+release_note = "Første TOS-udgivelse: officielt Docker Hub-image lovasoa/wbo:v2.18.48, enkelt container uden root (UID/GID 1000), containerport ændret til 8080, tavledata i /opt/app/server-data. AGPL-3.0-kildekode: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine kræves og installeres automatisk af App Center. DockerAppData/wbo/server-data skal kunne skrives af UID/GID 1000. WBO har som standard ingen login: alle, der kan nå port 18102, kan tegne på tavlerne. Brug det kun på et betroet netværk, eller sæt en godkendende reverse-proxy foran. Valgfri JWT-godkendelse er tilgængelig via AUTH_SECRET_KEY. Webgrænsefladen bruger almindelig HTTP. Brug TLS, før den eksponeres på internettet. Upstream er AGPL-3.0, og links til kildekode og licens findes i dette repository. aarch64-pakken er kun bygget og statisk valideret, uden test på ARM-hardware."
+
+[nl-nl]
+name = "WBO Whiteboard"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) is een gratis open-source online samenwerkingsbord. Meerdere personen kunnen tegelijk op hetzelfde bord tekenen, met deelbare bordlinks, onbeperkte canvassen, afbeeldingsimport, PNG-export en optionele JWT-authenticatie. Het draait in één container zonder root, zonder database of accountsysteem."
+release_note = "Eerste TOS-release: officiële Docker Hub-image lovasoa/wbo:v2.18.48, één container zonder root (UID/GID 1000), containerpoort gewijzigd naar 8080, bordgegevens in /opt/app/server-data. AGPL-3.0-broncode: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine vereist, wordt automatisch door App Center geïnstalleerd. DockerAppData/wbo/server-data moet schrijfbaar zijn voor UID/GID 1000. WBO heeft standaard geen login: iedereen die poort 18102 bereikt, kan op borden tekenen. Gebruik het alleen in een vertrouwd netwerk of plaats een authenticerende reverse-proxy ervoor. Optionele JWT-authenticatie is beschikbaar via AUTH_SECRET_KEY. De webinterface gebruikt gewoon HTTP. Gebruik TLS voordat u deze op internet zet. Upstream is AGPL-3.0, links naar broncode en licentie staan in deze repository. Het aarch64-pakket is alleen gebouwd en statisch gevalideerd, zonder test op ARM-hardware."
+
+[nb-no]
+name = "WBO Whiteboard"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) er en gratis åpen kildekode-nettbasert samarbeidstavle. Flere personer kan tegne på samme tavle samtidig, med delbare tavlelenker, ubegrensede lerreter, bildeimport, PNG-eksport og valgfri JWT-autentisering. Den kjører i én container uten root, uten database eller kontosystem."
+release_note = "Første TOS-utgivelse: offisielt Docker Hub-image lovasoa/wbo:v2.18.48, enkelt container uten root (UID/GID 1000), containerport endret til 8080, tavledata i /opt/app/server-data. AGPL-3.0-kildekode: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine kreves og installeres automatisk av App Center. DockerAppData/wbo/server-data må være skrivbar for UID/GID 1000. WBO har ingen innlogging som standard: alle som når port 18102 kan tegne på tavler. Bruk det bare på et klarert nettverk, eller sett en autentiserende reversproxy foran. Valgfri JWT-autentisering er tilgjengelig via AUTH_SECRET_KEY. Nettgrensesnittet bruker vanlig HTTP. Bruk TLS før det eksponeres på internett. Oppstrøms er AGPL-3.0, og lenker til kildekode og lisens finnes i dette repositoriet. aarch64-pakken er bare bygget og statisk validert, uten test på ARM-maskinvare."
+
+[sv-se]
+name = "WBO Whiteboard"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) är en gratis whiteboard för onlinesamarbete med öppen källkod. Flera personer kan rita på samma tavla samtidigt, med delbara tavellänkar, obegränsade ytor, bildimport, PNG-export och valfri JWT-autentisering. Den körs i en enda container utan root, utan databas eller kontosystem."
+release_note = "Första TOS-versionen: officiell Docker Hub-avbild lovasoa/wbo:v2.18.48, en container utan root (UID/GID 1000), containerport ändrad till 8080, taveldata i /opt/app/server-data. AGPL-3.0-källkod: https://github.com/lovasoa/whitebophir."
+important = "DockerEngine krävs och installeras automatiskt av App Center. DockerAppData/wbo/server-data måste vara skrivbar för UID/GID 1000. WBO har ingen inloggning som standard: alla som når port 18102 kan rita på tavlor. Använd det bara i ett betrott nätverk eller sätt en autentiserande omvänd proxy framför. Valfri JWT-autentisering finns via AUTH_SECRET_KEY. Webbgränssnittet använder vanlig HTTP. Använd TLS innan det exponeras mot internet. Upstream är AGPL-3.0 och länkar till källkod och licens finns i detta repository. aarch64-paketet är endast byggt och statiskt validerat, utan test på ARM-hårdvara."
+
+[el-gr]
+name = "WBO Πίνακας"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "Το WBO (WhiteBophir) είναι ένας δωρεάν διαδικτυακός συνεργατικός πίνακας ανοιχτού κώδικα. Πολλά άτομα μπορούν να σχεδιάζουν ταυτόχρονα στον ίδιο πίνακα, με κοινόχρηστους συνδέσμους, απεριόριστους καμβάδες, εισαγωγή εικόνων, εξαγωγή PNG και προαιρετικό έλεγχο ταυτότητας JWT. Εκτελείται σε ένα container χωρίς root, χωρίς βάση δεδομένων ή σύστημα λογαριασμών."
+release_note = "Πρώτη έκδοση TOS: επίσημη εικόνα Docker Hub lovasoa/wbo:v2.18.48, ένα container χωρίς root (UID/GID 1000), θύρα container άλλαξε σε 8080, δεδομένα πινάκων στο /opt/app/server-data. Πηγαίος κώδικας AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "Απαιτείται DockerEngine και εγκαθίσταται αυτόματα από το App Center. Το DockerAppData/wbo/server-data πρέπει να είναι εγγράψιμο από UID/GID 1000. Το WBO δεν έχει σύνδεση από προεπιλογή: όποιος φτάνει στη θύρα 18102 μπορεί να σχεδιάζει στους πίνακες. Χρησιμοποιήστε το μόνο σε αξιόπιστο δίκτυο ή τοποθετήστε μπροστά έναν αντίστροφο διακομιστή με έλεγχο ταυτότητας. Προαιρετικός έλεγχος ταυτότητας JWT είναι διαθέσιμος μέσω AUTH_SECRET_KEY. Η διεπαφή χρησιμοποιεί απλό HTTP. Χρησιμοποιήστε TLS πριν την εκθέσετε στο διαδίκτυο. Το upstream είναι AGPL-3.0 και οι σύνδεσμοι πηγαίου κώδικα και άδειας βρίσκονται σε αυτό το αποθετήριο. Το πακέτο aarch64 μόνο κατασκευάστηκε και επικυρώθηκε στατικά, χωρίς δοκιμή σε υλικό ARM."
+
+[ro-ro]
+name = "WBO Tablă"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) este o tablă albă colaborativă online gratuită și cu sursă deschisă. Mai multe persoane pot desena simultan pe aceeași tablă, cu linkuri partajabile, pânze nelimitate, import de imagini, export PNG și autentificare JWT opțională. Rulează într-un singur container fără root, fără bază de date sau sistem de conturi."
+release_note = "Prima versiune TOS: imagine oficială Docker Hub lovasoa/wbo:v2.18.48, container unic fără root (UID/GID 1000), portul containerului schimbat în 8080, datele tablelor în /opt/app/server-data. Sursă AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "Necesită DockerEngine, instalat automat de App Center. DockerAppData/wbo/server-data trebuie să fie scrivibil de UID/GID 1000. WBO nu are autentificare implicită: oricine poate ajunge la portul 18102 poate desena pe table. Folosiți-l doar într-o rețea de încredere sau puneți în față un proxy invers cu autentificare. Autentificarea JWT opțională este disponibilă prin AUTH_SECRET_KEY. Interfața folosește HTTP simplu. Folosiți TLS înainte de a o expune pe internet. Proiectul upstream este AGPL-3.0, iar linkurile către sursă și licență sunt în acest depozit. Pachetul aarch64 a fost doar compilat și validat static, fără test pe hardware ARM."
+
+[th-th]
+name = "WBO ไวท์บอร์ด"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) เป็นไวท์บอร์ดออนไลน์สำหรับทำงานร่วมกันแบบฟรีและโอเพนซอร์ส หลายคนสามารถวาดบนบอร์ดเดียวกันได้พร้อมกัน มีลิงก์บอร์ดที่แชร์ได้ ผืนผ้าใบไม่จำกัด การนำเข้ารูปภาพ การส่งออก PNG และการยืนยันตัวตน JWT แบบเลือกได้ ทำงานในคอนเทนเนอร์เดียวที่ไม่ใช้ root โดยไม่ต้องมีฐานข้อมูลหรือระบบบัญชี"
+release_note = "เวอร์ชัน TOS แรก: อิมเมจ Docker Hub อย่างเป็นทางการ lovasoa/wbo:v2.18.48 คอนเทนเนอร์เดียวไม่ใช้ root (UID/GID 1000) เปลี่ยนพอร์ตคอนเทนเนอร์เป็น 8080 ข้อมูลบอร์ดอยู่ที่ /opt/app/server-data ซอร์สโค้ด AGPL-3.0: https://github.com/lovasoa/whitebophir"
+important = "ต้องมี DockerEngine และ App Center จะติดตั้งให้อัตโนมัติ ไดเรกทอรี DockerAppData/wbo/server-data ต้องเขียนได้โดย UID/GID 1000 WBO ไม่มีระบบล็อกอินโดยค่าเริ่มต้น ใครก็ตามที่เข้าถึงพอร์ต 18102 ได้สามารถวาดบนบอร์ดได้ ใช้เฉพาะในเครือข่ายที่เชื่อถือได้หรือวาง reverse proxy ที่มีระบบยืนยันตัวตนไว้ข้างหน้า สามารถใช้ JWT ผ่าน AUTH_SECRET_KEY ได้ เว็บ UI ใช้ HTTP ธรรมดา ควรใช้ TLS ก่อนเปิดสู่อินเทอร์เน็ต โปรเจกต์ต้นทางเป็น AGPL-3.0 ลิงก์ซอร์สและสัญญาอนุญาตอยู่ในรีโพนี้ แพ็กเกจ aarch64 ทำเฉพาะการบิลด์และตรวจสอบแบบสแตติก ไม่ได้ทดสอบบนฮาร์ดแวร์ ARM"
+
+[vi-vn]
+name = "WBO Bảng trắng"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) là bảng trắng cộng tác trực tuyến miễn phí và mã nguồn mở. Nhiều người có thể vẽ trên cùng một bảng cùng lúc, với liên kết bảng chia sẻ được, canvas không giới hạn, nhập ảnh, xuất PNG và xác thực JWT tùy chọn. Ứng dụng chạy trong một container không phải root, không cần cơ sở dữ liệu hay hệ thống tài khoản."
+release_note = "Bản phát hành TOS đầu tiên: image chính thức trên Docker Hub lovasoa/wbo:v2.18.48, container đơn không phải root (UID/GID 1000), đổi cổng container thành 8080, dữ liệu bảng trong /opt/app/server-data. Mã nguồn AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "Cần DockerEngine và App Center sẽ tự động cài đặt. Thư mục DockerAppData/wbo/server-data phải cho phép UID/GID 1000 ghi. WBO mặc định không có đăng nhập: bất kỳ ai truy cập được cổng 18102 đều có thể vẽ trên bảng. Chỉ dùng trong mạng tin cậy hoặc đặt reverse proxy có xác thực phía trước. Có thể dùng xác thực JWT tùy chọn qua AUTH_SECRET_KEY. Giao diện web dùng HTTP thường. Hãy dùng TLS trước khi mở ra Internet. Dự án gốc dùng AGPL-3.0, liên kết mã nguồn và giấy phép có trong kho này. Gói aarch64 chỉ được build và kiểm tra tĩnh, chưa thử trên phần cứng ARM."
+
+[id-id]
+name = "WBO Papan Tulis"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) adalah papan tulis kolaboratif online gratis dan open source. Beberapa orang dapat menggambar di papan yang sama secara bersamaan, dengan tautan papan yang dapat dibagikan, kanvas tanpa batas, impor gambar, ekspor PNG, dan autentikasi JWT opsional. Berjalan dalam satu kontainer non-root, tanpa basis data atau sistem akun."
+release_note = "Rilis TOS pertama: image resmi Docker Hub lovasoa/wbo:v2.18.48, kontainer tunggal non-root (UID/GID 1000), port kontainer diubah menjadi 8080, data papan di /opt/app/server-data. Sumber AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "Membutuhkan DockerEngine dan dipasang otomatis oleh App Center. Direktori DockerAppData/wbo/server-data harus dapat ditulis oleh UID/GID 1000. WBO tidak memiliki login secara default: siapa pun yang dapat menjangkau port 18102 dapat menggambar di papan. Gunakan hanya di jaringan tepercaya atau letakkan reverse proxy dengan autentikasi di depannya. Autentikasi JWT opsional tersedia melalui AUTH_SECRET_KEY. Antarmuka web memakai HTTP biasa. Gunakan TLS sebelum mengeksposnya ke internet. Proyek hulu berlisensi AGPL-3.0, tautan sumber dan lisensi ada di repositori ini. Paket aarch64 hanya dibangun dan divalidasi secara statis, tanpa pengujian pada perangkat keras ARM."
+
+[ar-sa]
+name = "WBO لوح أبيض"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) هو لوح أبيض تعاوني عبر الإنترنت مجاني ومفتوح المصدر. يمكن لعدة أشخاص الرسم على اللوح نفسه في الوقت نفسه، مع روابط قابلة للمشاركة ولوحات غير محدودة واستيراد صور وتصدير PNG ومصادقة JWT اختيارية. يعمل في حاوية واحدة بدون root ودون قاعدة بيانات أو نظام حسابات."
+release_note = "أول إصدار TOS: صورة Docker Hub الرسمية lovasoa/wbo:v2.18.48، حاوية واحدة بدون root (UID/GID 1000)، تم تغيير منفذ الحاوية إلى 8080، وبيانات اللوحات في /opt/app/server-data. المصدر AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "يتطلب DockerEngine ويقوم App Center بتثبيته تلقائيا. يجب أن يكون المجلد DockerAppData/wbo/server-data قابلا للكتابة بواسطة UID/GID 1000. لا يوفر WBO تسجيل دخول افتراضيا: أي شخص يصل إلى المنفذ 18102 يمكنه الرسم على اللوحات. استخدمه فقط في شبكة موثوقة أو ضع أمامه وكيلا عكسيا مع مصادقة. تتوفر مصادقة JWT الاختيارية عبر AUTH_SECRET_KEY. واجهة الويب تستخدم HTTP عاديا. استخدم TLS قبل كشفها على الإنترنت. المشروع الأصلي مرخص AGPL-3.0 وروابط المصدر والترخيص موجودة في هذا المستودع. حزمة aarch64 تم بناؤها والتحقق منها بشكل ساكن فقط دون اختبار على عتاد ARM."
+
+[he-il]
+name = "WBO לוח לבן"
+auth = "Lesmor"
+version = "2.18.48-1"
+descript = "WBO (WhiteBophir) הוא לוח לבן שיתופי מקוון בחינם ובקוד פתוח. מספר אנשים יכולים לצייר על אותו לוח בו-זמנית, עם קישורי לוח לשיתוף, קנבסים ללא הגבלה, ייבוא תמונות, ייצוא PNG ואימות JWT אופציונלי. הוא פועל בקונטיינר יחיד ללא root, ללא מסד נתונים או מערכת חשבונות."
+release_note = "מהדורת TOS ראשונה: תמונת Docker Hub הרשמית lovasoa/wbo:v2.18.48, קונטיינר יחיד ללא root (UID/GID 1000), פורט הקונטיינר שונה ל-8080, נתוני הלוחות ב-/opt/app/server-data. קוד מקור AGPL-3.0: https://github.com/lovasoa/whitebophir."
+important = "נדרש DockerEngine והוא מותקן אוטומטית על ידי App Center. התיקייה DockerAppData/wbo/server-data חייבת להיות ניתנת לכתיבה על ידי UID/GID 1000. ל-WBO אין התחברות כברירת מחדל: כל מי שמגיע לפורט 18102 יכול לצייר על הלוחות. יש להשתמש בו רק ברשת מהימנה או להציב לפניו פרוקסי הפוך עם אימות. אימות JWT אופציונלי זמין דרך AUTH_SECRET_KEY. הממשק משתמש ב-HTTP פשוט. יש להשתמש ב-TLS לפני חשיפה לאינטרנט. הפרויקט המקורי ברישיון AGPL-3.0, וקישורים לקוד ולרישיון נמצאים במאגר זה. חבילת aarch64 נבנתה ואומתה סטטית בלבד, ללא בדיקה על חומרת ARM."
