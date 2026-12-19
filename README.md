@@ -1,8 +1,12 @@
-# WBO for TOS 7 · Docker application
+# WBO Whiteboard Studio for TOS 7 · Docker application
 
-TOS 7 Docker application package for [WBO / WhiteBophir](https://github.com/lovasoa/whitebophir)
-(package version `2.18.48-1`). App Center installs it through DockerEngine and
-runs the upstream `lovasoa/wbo:v2.18.48` image.
+TOS 7 Docker application package for [WBO / WhiteBophir](https://github.com/lovasoa/whitebophir),
+display name **WBO Whiteboard Studio** (package version `2.18.63.1`). App
+Center installs it through DockerEngine and runs the upstream
+`lovasoa/wbo:v2.18.63` image.
+
+The display name includes a suffix so the application can be distinguished
+from other WBO packages in the App Center.
 
 WBO is a free and open-source online collaborative whiteboard. Several people
 can draw on the same board at the same time, with shareable board links,
@@ -67,16 +71,35 @@ enabling it, because clients then need a valid token.
 
 ## Install
 
-Docker applications are installed by App Center from the online package; the
-local `/app/install/manual` path does not support Docker applications. For
-local functional validation, extract the package and run `docker compose up -d`.
+Docker applications are installed by App Center from the online package; manual
+installation of Docker applications is not supported. For local functional
+validation, extract the package and run:
+
+```bash
+docker compose up -d
+```
+
+## Privacy
+
+See [PRIVACY.md](PRIVACY.md) for data storage, retention, user rights, security
+measures, third-party services and the deletion channel. The package contains
+no telemetry and does not call third-party APIs at runtime.
+
+## Uninstall and data
+
+Boards and uploaded files are stored under
+`/Volume1/DockerAppData/wbo/server-data`. A normal uninstall keeps this
+directory so that boards survive reinstall. To remove all configuration and
+board data, delete the boards through the web interface, uninstall with the
+data-removal option, or remove `/Volume1/DockerAppData/wbo` manually. Back up
+this directory before uninstalling if you want to keep the boards.
 
 ## Validation
 
-- x86_64: validated on TOS 7.1.0498-beta / App Center 1.1.0012 with the final
-  package SHA-256; cold start and restart both healthy, web UI returns HTTP 200,
-  the process runs as UID 1000, the data directory is writable, and boards
-  persist across stop/start and container removal/recreation.
+- x86_64: direct Docker Compose validation with the exact final package and
+  root-owned data directories: cold start became healthy, the web UI returned
+  HTTP 200, the process ran as UID 1000, the data directory was writable, and a
+  probe file in `server-data` survived stop/start and `down`/recreate.
 - aarch64: build and static validation only; no ARM hardware was available.
 
 ## Notes
@@ -85,13 +108,22 @@ local functional validation, extract the package and run `docker compose up -d`.
   exposing it to the internet.
 - No external database, Redis or object storage is used.
 - Back up `DockerAppData/wbo/server-data` to back up all boards.
-- This package distributes the unmodified upstream image and only the TOS
-  integration files.
+- The upstream image is used unmodified. The image version was updated to
+  `v2.18.63`, which includes newer Node.js and Alpine base packages than earlier
+  releases.
+- The package does not include analytics or telemetry.
 
-## License
+## License notices
 
-Upstream WBO is licensed under **AGPL-3.0**. The full license text is in
-`LICENSE`; the corresponding source is
-<https://github.com/lovasoa/whitebophir>. This repository distributes only the
-TOS integration files (compose/config metadata) and does not modify the
-upstream application.
+- WBO / WhiteBophir is licensed under the GNU Affero General Public License
+  v3.0 (AGPL-3.0). Copyright belongs to the WhiteBophir contributors.
+  Upstream: <https://github.com/lovasoa/whitebophir>
+- The full AGPL-3.0 license text is included in this repository as `LICENSE`.
+- This TOS integration repository is licensed under AGPL-3.0.
+- The container image includes Node.js, Alpine Linux packages and npm
+  dependencies, each under its respective license.
+- WBO and the WBO name and logo remain subject to the upstream project's terms.
+  This package is an independent integration and is not affiliated with or
+  endorsed by the upstream project.
+- This repository distributes only the TOS integration files (compose/config
+  metadata) and does not modify the upstream application.

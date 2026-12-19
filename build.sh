@@ -81,7 +81,7 @@ if cfg.get('compose_project') != appid:
     raise SystemExit('config.ini: compose_project must equal id')
 if cfg.get('user') != appid:
     raise SystemExit('config.ini: user must equal id')
-if not re.fullmatch(r'\d+(\.\d+){0,2}(-[0-9A-Za-z.]+)?', str(cfg.get('version', ''))):
+if not re.fullmatch(r'\d+(\.\d+){0,3}(-[0-9A-Za-z.]+)?', str(cfg.get('version', ''))):
     raise SystemExit('config.ini: version must look like 1.2.3 or 1.2.3-1')
 if not isinstance(cfg.get('category'), list) or not cfg['category']:
     raise SystemExit('config.ini: category must be a non-empty list')
@@ -95,6 +95,8 @@ python3 - "$APPID" <<'PY'
 import configparser, sys
 appid = sys.argv[1]
 raw = open(f'{appid}.lang', 'rb').read()
+if b';' in raw:
+    raise SystemExit('app.lang: half-width semicolon is not allowed')
 if raw.startswith(b'\xef\xbb\xbf'):
     raise SystemExit('app.lang: UTF-8 BOM is not allowed')
 if b'\r\n' in raw:
